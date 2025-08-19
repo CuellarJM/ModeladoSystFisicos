@@ -1,2 +1,8 @@
-
-%Helloworld
+%Metodo de Cramer
+syms s m1 m2 b k1 k2 k3 F
+A = [m1*s^2 + b*s + k1 + k2 , -b*s - k2; -b*s - k2 , m2*s^2 + b*s + k3+k2];
+B = [ F;
+         0];
+FT = linsolve (A,B);
+FTordenada = collect(FT);
+disp(FTordenada);
